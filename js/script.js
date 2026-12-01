@@ -30,7 +30,9 @@
             's.shopee.co.id',
             'tokopedia.com',
             'www.tokopedia.com',
-            'tk.tokopedia.com'
+            'tk.tokopedia.com',
+            'whatsapp.com',
+            'www.whatsapp.com'
         ])
     );
 

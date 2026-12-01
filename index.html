@@ -18,7 +18,7 @@
     <link
         href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@600;700&display=swap"
         rel="stylesheet" crossorigin="anonymous" referrerpolicy="no-referrer">
-    <link rel="stylesheet" href="css/style.css?v=5">
+    <link rel="stylesheet" href="css/style.css?v=6">
 </head>
 
 <body>
@@ -108,6 +108,11 @@
             <symbol id="icon-spark" viewBox="0 0 24 24" fill="currentColor">
                 <path d="M12 2l2.2 6.8L21 11l-6.8 2.2L12 20l-2.2-6.8L3 11l6.8-2.2L12 2z" />
             </symbol>
+            <symbol id="icon-whatsapp" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"
+                stroke-linecap="round" stroke-linejoin="round">
+                <path d="M20.5 11.7a8.5 8.5 0 0 1-12.5 7.5L3.5 20.5l1.3-4.3A8.5 8.5 0 1 1 20.5 11.7z" />
+                <path d="M9.4 9.2c.2-.4.4-.4.7-.4h.5c.2 0 .4.1.5.4l.7 1.6c.1.2.1.5-.1.7l-.4.5c.4.8 1.1 1.5 1.9 1.9l.5-.4c.2-.2.5-.2.7-.1l1.6.7c.3.1.4.3.4.5v.5c0 .3 0 .5-.4.7-.5.3-1.4.4-2.5 0-1.3-.5-2.7-1.6-3.7-3.1-.8-1.2-1-2.3-.4-3.1z" />
+            </symbol>
         </defs>
     </svg>
 
@@ -172,6 +177,12 @@
                 <div class="trust-strip" aria-label="Ringkasan koleksi tautan">
                     <span class="trust-pill">
                         <svg class="icon-xs" aria-hidden="true">
+                            <use href="#icon-whatsapp" />
+                        </svg>
+                        2 Saluran WA
+                    </span>
+                    <span class="trust-pill">
+                        <svg class="icon-xs" aria-hidden="true">
                             <use href="#icon-shield" />
                         </svg>
                         10 Toko Pilihan
@@ -181,12 +192,6 @@
                             <use href="#icon-phone" />
                         </svg>
                         6 Produk Terkurasi
-                    </span>
-                    <span class="trust-pill">
-                        <svg class="icon-xs" aria-hidden="true">
-                            <use href="#icon-bag" />
-                        </svg>
-                        Shopee &amp; Tokopedia
                     </span>
                 </div>
             </header>
@@ -198,7 +203,7 @@
                         <use href="#icon-search" />
                     </svg>
                     <input type="search" id="searchInput" class="search-input" maxlength="100"
-                        placeholder="Cari nama toko, HP, laptop, Shopee, Tokopedia..." autocomplete="off"
+                        placeholder="Cari saluran WA, nama toko, HP, Shopee, Tokopedia..." autocomplete="off"
                         spellcheck="false" aria-label="Cari toko atau produk">
                     <kbd class="search-kbd" aria-hidden="true">/</kbd>
                     <button type="button" id="searchClearBtn" class="search-clear" aria-label="Hapus pencarian"
@@ -212,7 +217,11 @@
                 <nav class="filter-dock" aria-label="Filter kategori tautan">
                     <button type="button" class="filter-tab is-active" data-filter="all" aria-pressed="true">
                         <span>Semua</span>
-                        <span class="tab-count" data-count="all">16</span>
+                        <span class="tab-count" data-count="all">18</span>
+                    </button>
+                    <button type="button" class="filter-tab" data-filter="saluran" aria-pressed="false">
+                        <span>Saluran WA</span>
+                        <span class="tab-count" data-count="saluran">2</span>
                     </button>
                     <button type="button" class="filter-tab" data-filter="toko" aria-pressed="false">
                         <span>Nama Toko</span>
@@ -227,6 +236,96 @@
 
             <!-- Links Stack -->
             <div class="links-stack" id="linksStack">
+                <!-- Section: Saluran WA Update -->
+                <section class="hub-section" data-section="saluran" aria-labelledby="heading-saluran">
+                    <div class="section-header">
+                        <h2 class="section-heading" id="heading-saluran">Saluran WA Update</h2>
+                        <span class="section-count" data-section-count="saluran">2</span>
+                        <span class="section-line" aria-hidden="true"></span>
+                    </div>
+
+                    <div class="section-list section-grid-2">
+                        <!-- Saluran WA 1 -->
+                        <article class="link-item" data-category="saluran" data-marketplace="whatsapp"
+                            data-search="saluran wa update 1 whatsapp channel info stok promo gadget harian">
+                            <a href="https://whatsapp.com/channel/0029VbBhYI08F2pA7pRDAD3w" target="_blank"
+                                rel="noopener noreferrer nofollow" class="link-card link-card-wa"
+                                aria-label="Ikuti Saluran WA Update 1 di WhatsApp">
+                                <span class="card-thumb thumb-wa" aria-hidden="true">
+                                    <svg class="icon-link">
+                                        <use href="#icon-whatsapp" />
+                                    </svg>
+                                </span>
+
+                                <div class="card-body">
+                                    <span class="card-title">Saluran WA Update #1</span>
+                                    <div class="card-meta">
+                                        <span class="market-badge market-wa">
+                                            <svg class="icon-xxs" aria-hidden="true">
+                                                <use href="#icon-whatsapp" />
+                                            </svg>
+                                            WhatsApp
+                                        </span>
+                                        <span class="spec-chip">Info Update</span>
+                                    </div>
+                                </div>
+
+                                <span class="open-indicator" aria-hidden="true">
+                                    <svg class="icon-sm arrow-icon">
+                                        <use href="#icon-arrow-up-right" />
+                                    </svg>
+                                </span>
+                            </a>
+                            <button type="button" class="copy-btn"
+                                data-copy-url="https://whatsapp.com/channel/0029VbBhYI08F2pA7pRDAD3w"
+                                title="Salin tautan" aria-label="Salin tautan Saluran WA Update 1">
+                                <svg class="icon-copy" aria-hidden="true">
+                                    <use href="#icon-copy" />
+                                </svg>
+                            </button>
+                        </article>
+
+                        <!-- Saluran WA 2 -->
+                        <article class="link-item" data-category="saluran" data-marketplace="whatsapp"
+                            data-search="saluran wa update 2 whatsapp channel info stok promo gadget harian">
+                            <a href="https://whatsapp.com/channel/0029Vb9NykZ77qVJx4Ylkm11" target="_blank"
+                                rel="noopener noreferrer nofollow" class="link-card link-card-wa"
+                                aria-label="Ikuti Saluran WA Update 2 di WhatsApp">
+                                <span class="card-thumb thumb-wa" aria-hidden="true">
+                                    <svg class="icon-link">
+                                        <use href="#icon-whatsapp" />
+                                    </svg>
+                                </span>
+
+                                <div class="card-body">
+                                    <span class="card-title">Saluran WA Update #2</span>
+                                    <div class="card-meta">
+                                        <span class="market-badge market-wa">
+                                            <svg class="icon-xxs" aria-hidden="true">
+                                                <use href="#icon-whatsapp" />
+                                            </svg>
+                                            WhatsApp
+                                        </span>
+                                        <span class="spec-chip">Info Update</span>
+                                    </div>
+                                </div>
+
+                                <span class="open-indicator" aria-hidden="true">
+                                    <svg class="icon-sm arrow-icon">
+                                        <use href="#icon-arrow-up-right" />
+                                    </svg>
+                                </span>
+                            </a>
+                            <button type="button" class="copy-btn"
+                                data-copy-url="https://whatsapp.com/channel/0029Vb9NykZ77qVJx4Ylkm11"
+                                title="Salin tautan" aria-label="Salin tautan Saluran WA Update 2">
+                                <svg class="icon-copy" aria-hidden="true">
+                                    <use href="#icon-copy" />
+                                </svg>
+                            </button>
+                        </article>
+                    </div>
+                </section>
                 <!-- Section: Nama Toko -->
                 <section class="hub-section" data-section="toko" aria-labelledby="heading-toko">
                     <div class="section-header">
@@ -965,7 +1064,7 @@
         <span class="toast-text" id="glassToastText"></span>
     </div>
 
-    <script src="js/script.js?v=4" defer></script>
+    <script src="js/script.js?v=5" defer></script>
 </body>
 
 </html>

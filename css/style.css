@@ -867,6 +867,68 @@ html.is-framed body {
     gap: 0.8rem;
 }
 
+.section-grid-2 {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 0.8rem;
+}
+
+@media (min-width: 580px) {
+    .section-grid-2 {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .section-grid-2 .open-indicator {
+        display: none;
+    }
+}
+
+.link-card-wa {
+    background: linear-gradient(
+        145deg,
+        rgba(37, 211, 102, 0.14) 0%,
+        rgba(255, 255, 255, 0.05) 58%,
+        rgba(16, 185, 129, 0.1) 100%
+    );
+    border-color: rgba(74, 222, 128, 0.28);
+}
+
+[data-theme="light"] .link-card-wa {
+    background: linear-gradient(
+        145deg,
+        rgba(220, 252, 231, 0.86) 0%,
+        rgba(255, 255, 255, 0.92) 60%,
+        rgba(209, 250, 229, 0.82) 100%
+    );
+    border-color: rgba(22, 163, 74, 0.28);
+}
+
+.link-item:hover .link-card-wa {
+    border-color: rgba(74, 222, 128, 0.55);
+    box-shadow:
+        var(--shadow-card-hover),
+        0 0 26px rgba(34, 197, 94, 0.18),
+        inset 0 1px 0 var(--specular-line);
+}
+
+.thumb-wa {
+    background: linear-gradient(145deg, rgba(37, 211, 102, 0.28), rgba(16, 185, 129, 0.16));
+    border-color: rgba(74, 222, 128, 0.44);
+    color: #86efac;
+}
+
+[data-theme="light"] .thumb-wa {
+    background: linear-gradient(145deg, #22c55e, #16a34a);
+    border-color: rgba(255, 255, 255, 0.75);
+    color: #ffffff;
+}
+
+.market-wa {
+    background: var(--tokopedia-bg);
+    border: 1px solid var(--tokopedia-border);
+    color: var(--tokopedia-text);
+}
+
 /* Curator Note Banner */
 .curator-note {
     padding: 0.9rem 1.05rem;
