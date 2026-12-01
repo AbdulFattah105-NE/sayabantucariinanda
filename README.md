@@ -9,8 +9,15 @@ Halaman Link Hub bergaya modern glassmorphism yang menampilkan **Nama Toko** dan
 - **Mode Gelap & Terang** — Dukungan tema Obsidian Dark dan Daylight Light yang tersimpan otomatis.
 - **Salin & Bagikan Cepat** — Salin tautan per item atau bagikan halaman dengan notifikasi toast interaktif.
 
+## Keamanan
+- **Content-Security-Policy (CSP) Ketat** — Memblokir inline script, inline style, inline event handler, frame, worker, object, dan koneksi keluar (`connect-src 'none'`).
+- **Allowlist Domain Marketplace HTTPS** — JavaScript memvalidasi setiap klik & salin tautan agar hanya mengarah ke domain resmi Shopee & Tokopedia lewat HTTPS.
+- **Anti-Clickjacking** — Proteksi frame-busting di `js/script.js` serta konfigurasi HTTP Security Headers di `_headers` (siap untuk Netlify/Cloudflare Pages).
+- **Isolasi & Privasi** — Skrip dibungkus IIFE `'use strict'`, `rel="noopener noreferrer nofollow"`, `referrerpolicy="no-referrer"`, serta sanitasi URL halaman saat dibagikan.
+
 ## Struktur
 - `index.html` — Struktur halaman, CSP hardening, dan daftar tautan affiliate
 - `css/style.css` — Tema modern Dark/Light Aurora Glassmorphism responsif
-- `js/script.js` — Pencarian instan, filter kategori, salin/bagikan tautan, tema, dan spotlight interaktif
+- `js/script.js` — Pencarian instan, filter kategori, allowlist URL, anti-clickjacking, salin/bagikan tautan, dan tema
+- `_headers` — Konfigurasi HTTP Security Headers (CSP, HSTS, X-Frame-Options, Permissions-Policy)
 - `favicon.svg` — Ikon halaman

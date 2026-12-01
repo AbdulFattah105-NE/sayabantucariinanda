@@ -5,9 +5,10 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta http-equiv="Content-Security-Policy"
-        content="default-src 'none'; script-src 'self'; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self'; connect-src 'none'; object-src 'none'; base-uri 'self'; form-action 'none';">
+        content="default-src 'none'; script-src 'self'; script-src-attr 'none'; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self'; connect-src 'none'; object-src 'none'; media-src 'none'; frame-src 'none'; child-src 'none'; worker-src 'none'; manifest-src 'self'; base-uri 'self'; form-action 'none';">
     <meta name="referrer" content="no-referrer">
     <meta name="theme-color" content="#050914">
+    <meta name="robots" content="index, follow">
     <title>sayabantucariinanda — Rekomendasi Gadget &amp; Laptop</title>
     <meta name="description"
         content="Kumpulan tautan resmi toko dan produk rekomendasi gadget &amp; laptop pilihan dari sayabantucariinanda.">
@@ -17,7 +18,7 @@
     <link
         href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@600;700&display=swap"
         rel="stylesheet" crossorigin="anonymous" referrerpolicy="no-referrer">
-    <link rel="stylesheet" href="css/style.css?v=4">
+    <link rel="stylesheet" href="css/style.css?v=5">
 </head>
 
 <body>
@@ -196,9 +197,9 @@
                     <svg class="search-icon" aria-hidden="true">
                         <use href="#icon-search" />
                     </svg>
-                    <input type="search" id="searchInput" class="search-input"
+                    <input type="search" id="searchInput" class="search-input" maxlength="100"
                         placeholder="Cari nama toko, HP, laptop, Shopee, Tokopedia..." autocomplete="off"
-                        aria-label="Cari toko atau produk">
+                        spellcheck="false" aria-label="Cari toko atau produk">
                     <kbd class="search-kbd" aria-hidden="true">/</kbd>
                     <button type="button" id="searchClearBtn" class="search-clear" aria-label="Hapus pencarian"
                         hidden>
@@ -924,7 +925,7 @@
         <span class="toast-text" id="glassToastText"></span>
     </div>
 
-    <script src="js/script.js?v=3"></script>
+    <script src="js/script.js?v=4" defer></script>
 </body>
 
 </html>
