@@ -200,7 +200,10 @@ function updateView() {
             const category = item.getAttribute('data-category') || '';
             const searchable = `${item.getAttribute('data-search') || ''} ${item.textContent || ''}`.toLowerCase();
 
-            const matchesCategory = activeCategory === 'all' || category === activeCategory;
+            const matchesCategory =
+                activeCategory === 'all' ||
+                category === activeCategory ||
+                sectionKey === activeCategory;
             const matchesSearch = terms.length === 0 || terms.every((term) => searchable.includes(term));
             const shouldShow = matchesCategory && matchesSearch;
 

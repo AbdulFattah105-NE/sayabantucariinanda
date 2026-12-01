@@ -17,7 +17,7 @@
     <link
         href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@600;700&display=swap"
         rel="stylesheet" crossorigin="anonymous" referrerpolicy="no-referrer">
-    <link rel="stylesheet" href="css/style.css?v=2">
+    <link rel="stylesheet" href="css/style.css?v=4">
 </head>
 
 <body>
@@ -173,19 +173,19 @@
                         <svg class="icon-xs" aria-hidden="true">
                             <use href="#icon-shield" />
                         </svg>
-                        1 Toko Pilihan
+                        9 Toko Pilihan
                     </span>
                     <span class="trust-pill">
                         <svg class="icon-xs" aria-hidden="true">
                             <use href="#icon-phone" />
                         </svg>
-                        5 Produk Terkurasi
+                        6 Produk Terkurasi
                     </span>
                     <span class="trust-pill">
                         <svg class="icon-xs" aria-hidden="true">
                             <use href="#icon-bag" />
                         </svg>
-                        Tautan Shopee
+                        Shopee &amp; Tokopedia
                     </span>
                 </div>
             </header>
@@ -197,7 +197,7 @@
                         <use href="#icon-search" />
                     </svg>
                     <input type="search" id="searchInput" class="search-input"
-                        placeholder="Cari HP, laptop, garansi, atau nama produk..." autocomplete="off"
+                        placeholder="Cari nama toko, HP, laptop, Shopee, Tokopedia..." autocomplete="off"
                         aria-label="Cari toko atau produk">
                     <kbd class="search-kbd" aria-hidden="true">/</kbd>
                     <button type="button" id="searchClearBtn" class="search-clear" aria-label="Hapus pencarian"
@@ -211,19 +211,15 @@
                 <nav class="filter-dock" aria-label="Filter kategori tautan">
                     <button type="button" class="filter-tab is-active" data-filter="all" aria-pressed="true">
                         <span>Semua</span>
-                        <span class="tab-count" data-count="all">6</span>
+                        <span class="tab-count" data-count="all">15</span>
                     </button>
                     <button type="button" class="filter-tab" data-filter="toko" aria-pressed="false">
                         <span>Nama Toko</span>
-                        <span class="tab-count" data-count="toko">1</span>
+                        <span class="tab-count" data-count="toko">9</span>
                     </button>
-                    <button type="button" class="filter-tab" data-filter="hp" aria-pressed="false">
-                        <span>HP</span>
-                        <span class="tab-count" data-count="hp">4</span>
-                    </button>
-                    <button type="button" class="filter-tab" data-filter="laptop" aria-pressed="false">
-                        <span>Laptop</span>
-                        <span class="tab-count" data-count="laptop">1</span>
+                    <button type="button" class="filter-tab" data-filter="produk" aria-pressed="false">
+                        <span>Produk</span>
+                        <span class="tab-count" data-count="produk">6</span>
                     </button>
                 </nav>
             </div>
@@ -234,11 +230,28 @@
                 <section class="hub-section" data-section="toko" aria-labelledby="heading-toko">
                     <div class="section-header">
                         <h2 class="section-heading" id="heading-toko">Nama Toko</h2>
-                        <span class="section-count" data-section-count="toko">1</span>
+                        <span class="section-count" data-section-count="toko">9</span>
                         <span class="section-line" aria-hidden="true"></span>
                     </div>
 
+                    <div class="curator-note" role="note" aria-label="Catatan kurator">
+                        <div class="curator-note-head">
+                            <span class="curator-badge">
+                                <svg class="icon-xxs" aria-hidden="true">
+                                    <use href="#icon-spark" />
+                                </svg>
+                                Catatan Belanja
+                            </span>
+                            <p class="curator-motto">Belilah HP usahakan fungsi, bukan gengsi!</p>
+                        </div>
+                        <p class="curator-text">
+                            Pilihan toko HP bekas murah berkualitas &mdash; cocok buat yang suka <strong>oprek / tune up ringan</strong>,
+                            dan bonus jika dapat unit <strong>batangan tinggal pakai</strong> (tinggal beli charger jika perlu).
+                        </p>
+                    </div>
+
                     <div class="section-list">
+                        <!-- Toko 1 (Featured) -->
                         <article class="link-item" data-category="toko" data-marketplace="shopee"
                             data-search="hp second bergaransi nama toko pilihan shopee garansi smartphone">
                             <a href="https://s.shopee.co.id/AAIwPLWEcM" target="_blank" rel="noopener noreferrer"
@@ -290,32 +303,20 @@
                                 </svg>
                             </button>
                         </article>
-                    </div>
-                </section>
 
-                <!-- Section: Produk -->
-                <section class="hub-section" data-section="produk" aria-labelledby="heading-produk">
-                    <div class="section-header">
-                        <h2 class="section-heading" id="heading-produk">Produk Pilihan</h2>
-                        <span class="section-count" data-section-count="produk">5</span>
-                        <span class="section-line" aria-hidden="true"></span>
-                    </div>
-
-                    <div class="section-list">
-                        <!-- Produk 1 -->
-                        <article class="link-item" data-category="hp" data-marketplace="shopee"
-                            data-search="mesin minus infinix hot 40 pro bonus unit hp bahan sparepart shopee">
-                            <a href="https://s.shopee.co.id/1W0y5U5o0W" target="_blank" rel="noopener noreferrer"
-                                class="link-card"
-                                aria-label="Buka produk Mesin Minus Infinix Hot 40 Pro Bonus Unit di Shopee">
-                                <span class="card-thumb thumb-repair" aria-hidden="true">
+                        <!-- Toko 2 -->
+                        <article class="link-item" data-category="toko" data-marketplace="shopee"
+                            data-search="hably store toko shopee hp bekas murah berkualitas oprek tune up batangan">
+                            <a href="https://shopee.co.id/hablystore#product_list" target="_blank" rel="noopener noreferrer"
+                                class="link-card" aria-label="Buka toko HABLY STORE di Shopee">
+                                <span class="card-thumb thumb-store-shopee" aria-hidden="true">
                                     <svg class="icon-link">
-                                        <use href="#icon-wrench" />
+                                        <use href="#icon-store" />
                                     </svg>
                                 </span>
 
                                 <div class="card-body">
-                                    <span class="card-title">Mesin Minus Infinix Hot 40 Pro Bonus Unit</span>
+                                    <span class="card-title">HABLY STORE</span>
                                     <div class="card-meta">
                                         <span class="market-badge market-shopee">
                                             <svg class="icon-xxs" aria-hidden="true">
@@ -323,8 +324,8 @@
                                             </svg>
                                             Shopee
                                         </span>
-                                        <span class="spec-chip chip-warn">Unit Minus</span>
-                                        <span class="spec-chip">Bonus Unit</span>
+                                        <span class="spec-chip chip-accent">Toko Pilihan</span>
+                                        <span class="spec-chip">HP Bekas / Oprek</span>
                                     </div>
                                 </div>
 
@@ -334,28 +335,27 @@
                                     </svg>
                                 </span>
                             </a>
-                            <button type="button" class="copy-btn" data-copy-url="https://s.shopee.co.id/1W0y5U5o0W"
-                                title="Salin tautan"
-                                aria-label="Salin tautan Mesin Minus Infinix Hot 40 Pro Bonus Unit">
+                            <button type="button" class="copy-btn" data-copy-url="https://shopee.co.id/hablystore#product_list"
+                                title="Salin tautan" aria-label="Salin tautan HABLY STORE">
                                 <svg class="icon-copy" aria-hidden="true">
                                     <use href="#icon-copy" />
                                 </svg>
                             </button>
                         </article>
 
-                        <!-- Produk 2 -->
-                        <article class="link-item" data-category="hp" data-marketplace="shopee"
-                            data-search="hp oppo a78 5g 8/256gb second smartphone shopee">
-                            <a href="https://s.shopee.co.id/4LL8BY1eDB" target="_blank" rel="noopener noreferrer"
-                                class="link-card" aria-label="Buka produk HP OPPO A78 5G 8/256GB Second di Shopee">
-                                <span class="card-thumb thumb-phone" aria-hidden="true">
+                        <!-- Toko 3 -->
+                        <article class="link-item" data-category="toko" data-marketplace="shopee"
+                            data-search="nextin store toko shopee hp bekas murah berkualitas oprek tune up batangan">
+                            <a href="https://s.shopee.co.id/9zrTuZbMrB" target="_blank" rel="noopener noreferrer"
+                                class="link-card" aria-label="Buka toko NEXTIN STORE di Shopee">
+                                <span class="card-thumb thumb-store-shopee" aria-hidden="true">
                                     <svg class="icon-link">
-                                        <use href="#icon-phone" />
+                                        <use href="#icon-store" />
                                     </svg>
                                 </span>
 
                                 <div class="card-body">
-                                    <span class="card-title">HP OPPO A78 5G 8/256GB Second</span>
+                                    <span class="card-title">NEXTIN STORE</span>
                                     <div class="card-meta">
                                         <span class="market-badge market-shopee">
                                             <svg class="icon-xxs" aria-hidden="true">
@@ -363,7 +363,293 @@
                                             </svg>
                                             Shopee
                                         </span>
-                                        <span class="spec-chip chip-accent">5G</span>
+                                        <span class="spec-chip chip-accent">Toko Pilihan</span>
+                                        <span class="spec-chip">HP Bekas / Oprek</span>
+                                    </div>
+                                </div>
+
+                                <span class="open-indicator" aria-hidden="true">
+                                    <svg class="icon-sm arrow-icon">
+                                        <use href="#icon-arrow-up-right" />
+                                    </svg>
+                                </span>
+                            </a>
+                            <button type="button" class="copy-btn" data-copy-url="https://s.shopee.co.id/9zrTuZbMrB"
+                                title="Salin tautan" aria-label="Salin tautan NEXTIN STORE">
+                                <svg class="icon-copy" aria-hidden="true">
+                                    <use href="#icon-copy" />
+                                </svg>
+                            </button>
+                        </article>
+
+                        <!-- Toko 4 -->
+                        <article class="link-item" data-category="toko" data-marketplace="shopee"
+                            data-search="cmy store id toko shopee hp bekas murah oprek tune up servis batangan">
+                            <a href="https://s.shopee.co.id/7AfNcjKO46" target="_blank" rel="noopener noreferrer"
+                                class="link-card" aria-label="Buka toko CMY Store id di Shopee">
+                                <span class="card-thumb thumb-store-shopee" aria-hidden="true">
+                                    <svg class="icon-link">
+                                        <use href="#icon-store" />
+                                    </svg>
+                                </span>
+
+                                <div class="card-body">
+                                    <span class="card-title">CMY Store id</span>
+                                    <div class="card-meta">
+                                        <span class="market-badge market-shopee">
+                                            <svg class="icon-xxs" aria-hidden="true">
+                                                <use href="#icon-bag" />
+                                            </svg>
+                                            Shopee
+                                        </span>
+                                        <span class="spec-chip">HP Bekas</span>
+                                        <span class="spec-chip chip-warn">Oprek / Tune Up</span>
+                                    </div>
+                                </div>
+
+                                <span class="open-indicator" aria-hidden="true">
+                                    <svg class="icon-sm arrow-icon">
+                                        <use href="#icon-arrow-up-right" />
+                                    </svg>
+                                </span>
+                            </a>
+                            <button type="button" class="copy-btn" data-copy-url="https://s.shopee.co.id/7AfNcjKO46"
+                                title="Salin tautan" aria-label="Salin tautan CMY Store id">
+                                <svg class="icon-copy" aria-hidden="true">
+                                    <use href="#icon-copy" />
+                                </svg>
+                            </button>
+                        </article>
+
+                        <!-- Toko 5 -->
+                        <article class="link-item" data-category="toko" data-marketplace="shopee"
+                            data-search="review murah toko shopee hp bekas murah oprek tune up servis batangan">
+                            <a href="https://s.shopee.co.id/4VecRvjAFZ" target="_blank" rel="noopener noreferrer"
+                                class="link-card" aria-label="Buka toko Review Murah di Shopee">
+                                <span class="card-thumb thumb-store-shopee" aria-hidden="true">
+                                    <svg class="icon-link">
+                                        <use href="#icon-store" />
+                                    </svg>
+                                </span>
+
+                                <div class="card-body">
+                                    <span class="card-title">Review Murah</span>
+                                    <div class="card-meta">
+                                        <span class="market-badge market-shopee">
+                                            <svg class="icon-xxs" aria-hidden="true">
+                                                <use href="#icon-bag" />
+                                            </svg>
+                                            Shopee
+                                        </span>
+                                        <span class="spec-chip">HP Bekas</span>
+                                        <span class="spec-chip chip-warn">Oprek / Tune Up</span>
+                                    </div>
+                                </div>
+
+                                <span class="open-indicator" aria-hidden="true">
+                                    <svg class="icon-sm arrow-icon">
+                                        <use href="#icon-arrow-up-right" />
+                                    </svg>
+                                </span>
+                            </a>
+                            <button type="button" class="copy-btn" data-copy-url="https://s.shopee.co.id/4VecRvjAFZ"
+                                title="Salin tautan" aria-label="Salin tautan Review Murah">
+                                <svg class="icon-copy" aria-hidden="true">
+                                    <use href="#icon-copy" />
+                                </svg>
+                            </button>
+                        </article>
+
+                        <!-- Toko 6 -->
+                        <article class="link-item" data-category="toko" data-marketplace="shopee"
+                            data-search="chun_mahsun chun mahsun toko shopee hp bekas murah oprek tune up servis batangan">
+                            <a href="https://s.shopee.co.id/1W10sdyPsx" target="_blank" rel="noopener noreferrer"
+                                class="link-card" aria-label="Buka toko Chun_Mahsun di Shopee">
+                                <span class="card-thumb thumb-store-shopee" aria-hidden="true">
+                                    <svg class="icon-link">
+                                        <use href="#icon-store" />
+                                    </svg>
+                                </span>
+
+                                <div class="card-body">
+                                    <span class="card-title">Chun_Mahsun</span>
+                                    <div class="card-meta">
+                                        <span class="market-badge market-shopee">
+                                            <svg class="icon-xxs" aria-hidden="true">
+                                                <use href="#icon-bag" />
+                                            </svg>
+                                            Shopee
+                                        </span>
+                                        <span class="spec-chip">HP Bekas</span>
+                                        <span class="spec-chip chip-warn">Oprek / Tune Up</span>
+                                    </div>
+                                </div>
+
+                                <span class="open-indicator" aria-hidden="true">
+                                    <svg class="icon-sm arrow-icon">
+                                        <use href="#icon-arrow-up-right" />
+                                    </svg>
+                                </span>
+                            </a>
+                            <button type="button" class="copy-btn" data-copy-url="https://s.shopee.co.id/1W10sdyPsx"
+                                title="Salin tautan" aria-label="Salin tautan Chun_Mahsun">
+                                <svg class="icon-copy" aria-hidden="true">
+                                    <use href="#icon-copy" />
+                                </svg>
+                            </button>
+                        </article>
+
+                        <!-- Toko 7 -->
+                        <article class="link-item" data-category="toko" data-marketplace="shopee"
+                            data-search="ardi sekai toko shopee hp bekas murah oprek tune up servis batangan">
+                            <a href="https://s.shopee.co.id/7KynpTUmAb" target="_blank" rel="noopener noreferrer"
+                                class="link-card" aria-label="Buka toko Ardi Sekai di Shopee">
+                                <span class="card-thumb thumb-store-shopee" aria-hidden="true">
+                                    <svg class="icon-link">
+                                        <use href="#icon-store" />
+                                    </svg>
+                                </span>
+
+                                <div class="card-body">
+                                    <span class="card-title">Ardi Sekai</span>
+                                    <div class="card-meta">
+                                        <span class="market-badge market-shopee">
+                                            <svg class="icon-xxs" aria-hidden="true">
+                                                <use href="#icon-bag" />
+                                            </svg>
+                                            Shopee
+                                        </span>
+                                        <span class="spec-chip">HP Bekas</span>
+                                        <span class="spec-chip chip-warn">Oprek / Tune Up</span>
+                                    </div>
+                                </div>
+
+                                <span class="open-indicator" aria-hidden="true">
+                                    <svg class="icon-sm arrow-icon">
+                                        <use href="#icon-arrow-up-right" />
+                                    </svg>
+                                </span>
+                            </a>
+                            <button type="button" class="copy-btn" data-copy-url="https://s.shopee.co.id/7KynpTUmAb"
+                                title="Salin tautan" aria-label="Salin tautan Ardi Sekai">
+                                <svg class="icon-copy" aria-hidden="true">
+                                    <use href="#icon-copy" />
+                                </svg>
+                            </button>
+                        </article>
+
+                        <!-- Toko 8 -->
+                        <article class="link-item" data-category="toko" data-marketplace="tokopedia"
+                            data-search="misterbb toko tokopedia hp bekas murah oprek tune up servis batangan">
+                            <a href="https://tk.tokopedia.com/ZSs6hfPqt/" target="_blank" rel="noopener noreferrer"
+                                class="link-card" aria-label="Buka toko Misterbb di Tokopedia">
+                                <span class="card-thumb thumb-store-tokopedia" aria-hidden="true">
+                                    <svg class="icon-link">
+                                        <use href="#icon-store" />
+                                    </svg>
+                                </span>
+
+                                <div class="card-body">
+                                    <span class="card-title">Misterbb</span>
+                                    <div class="card-meta">
+                                        <span class="market-badge market-tokopedia">
+                                            <svg class="icon-xxs" aria-hidden="true">
+                                                <use href="#icon-bag" />
+                                            </svg>
+                                            Tokopedia
+                                        </span>
+                                        <span class="spec-chip">HP Bekas</span>
+                                        <span class="spec-chip chip-warn">Oprek / Tune Up</span>
+                                    </div>
+                                </div>
+
+                                <span class="open-indicator" aria-hidden="true">
+                                    <svg class="icon-sm arrow-icon">
+                                        <use href="#icon-arrow-up-right" />
+                                    </svg>
+                                </span>
+                            </a>
+                            <button type="button" class="copy-btn" data-copy-url="https://tk.tokopedia.com/ZSs6hfPqt/"
+                                title="Salin tautan" aria-label="Salin tautan Misterbb">
+                                <svg class="icon-copy" aria-hidden="true">
+                                    <use href="#icon-copy" />
+                                </svg>
+                            </button>
+                        </article>
+
+                        <!-- Toko 9 -->
+                        <article class="link-item" data-category="toko" data-marketplace="shopee"
+                            data-search="arwana cell arwana_cell toko pilihan shopee hp bekas murah berkualitas">
+                            <a href="https://shopee.co.id/arwana_cell#product_list" target="_blank"
+                                rel="noopener noreferrer" class="link-card" aria-label="Buka toko Arwana Cell di Shopee">
+                                <span class="card-thumb thumb-store-shopee" aria-hidden="true">
+                                    <svg class="icon-link">
+                                        <use href="#icon-store" />
+                                    </svg>
+                                </span>
+
+                                <div class="card-body">
+                                    <span class="card-title">Arwana Cell</span>
+                                    <div class="card-meta">
+                                        <span class="market-badge market-shopee">
+                                            <svg class="icon-xxs" aria-hidden="true">
+                                                <use href="#icon-bag" />
+                                            </svg>
+                                            Shopee
+                                        </span>
+                                        <span class="spec-chip chip-accent">Toko Pilihan</span>
+                                        <span class="spec-chip">HP Bekas</span>
+                                    </div>
+                                </div>
+
+                                <span class="open-indicator" aria-hidden="true">
+                                    <svg class="icon-sm arrow-icon">
+                                        <use href="#icon-arrow-up-right" />
+                                    </svg>
+                                </span>
+                            </a>
+                            <button type="button" class="copy-btn"
+                                data-copy-url="https://shopee.co.id/arwana_cell#product_list" title="Salin tautan"
+                                aria-label="Salin tautan Arwana Cell">
+                                <svg class="icon-copy" aria-hidden="true">
+                                    <use href="#icon-copy" />
+                                </svg>
+                            </button>
+                        </article>
+                    </div>
+                </section>
+
+                <!-- Section: Produk -->
+                <section class="hub-section" data-section="produk" aria-labelledby="heading-produk">
+                    <div class="section-header">
+                        <h2 class="section-heading" id="heading-produk">Produk Pilihan</h2>
+                        <span class="section-count" data-section-count="produk">6</span>
+                        <span class="section-line" aria-hidden="true"></span>
+                    </div>
+
+                    <div class="section-list">
+                        <!-- Produk 1 -->
+                        <article class="link-item" data-category="hp" data-marketplace="shopee"
+                            data-search="infinix note 30 pro 8/256 second ex garansi resmi hp smartphone shopee">
+                            <a href="https://shopee.co.id/infinix-note-30-pro-8-256-second-ex-garansi-resmi-i.231762022.51821085907?extraParams=%7B%22display_model_id%22%3A351696473546%2C%22model_selection_logic%22%3A3%7D&amp;image_ids=id-11134201-81zte-mw6ukwrmi492b1"
+                                target="_blank" rel="noopener noreferrer" class="link-card"
+                                aria-label="Buka produk Infinix Note 30 Pro 8/256 Second Ex Garansi Resmi di Shopee">
+                                <span class="card-thumb thumb-phone" aria-hidden="true">
+                                    <svg class="icon-link">
+                                        <use href="#icon-phone" />
+                                    </svg>
+                                </span>
+
+                                <div class="card-body">
+                                    <span class="card-title">Infinix Note 30 Pro 8/256 Second Ex Garansi Resmi</span>
+                                    <div class="card-meta">
+                                        <span class="market-badge market-shopee">
+                                            <svg class="icon-xxs" aria-hidden="true">
+                                                <use href="#icon-bag" />
+                                            </svg>
+                                            Shopee
+                                        </span>
+                                        <span class="spec-chip chip-accent">Ex Garansi Resmi</span>
                                         <span class="spec-chip">8/256GB</span>
                                         <span class="spec-chip">Second</span>
                                     </div>
@@ -375,8 +661,50 @@
                                     </svg>
                                 </span>
                             </a>
-                            <button type="button" class="copy-btn" data-copy-url="https://s.shopee.co.id/4LL8BY1eDB"
-                                title="Salin tautan" aria-label="Salin tautan HP OPPO A78 5G 8/256GB Second">
+                            <button type="button" class="copy-btn"
+                                data-copy-url="https://shopee.co.id/infinix-note-30-pro-8-256-second-ex-garansi-resmi-i.231762022.51821085907?extraParams=%7B%22display_model_id%22%3A351696473546%2C%22model_selection_logic%22%3A3%7D&amp;image_ids=id-11134201-81zte-mw6ukwrmi492b1"
+                                title="Salin tautan"
+                                aria-label="Salin tautan Infinix Note 30 Pro 8/256 Second Ex Garansi Resmi">
+                                <svg class="icon-copy" aria-hidden="true">
+                                    <use href="#icon-copy" />
+                                </svg>
+                            </button>
+                        </article>
+
+                        <!-- Produk 2 -->
+                        <article class="link-item" data-category="hp" data-marketplace="shopee"
+                            data-search="poco m4 pro 6/128 dapet casan tanya admin 1000000 1jt hp xiaomi shopee">
+                            <a href="https://s.shopee.co.id/AUvzbpznFq" target="_blank" rel="noopener noreferrer"
+                                class="link-card" aria-label="Buka produk Poco M4 Pro 6/128GB Dapet Casan di Shopee">
+                                <span class="card-thumb thumb-phone" aria-hidden="true">
+                                    <svg class="icon-link">
+                                        <use href="#icon-phone" />
+                                    </svg>
+                                </span>
+
+                                <div class="card-body">
+                                    <span class="card-title">Poco M4 Pro 6/128GB &mdash; Dapet Casan</span>
+                                    <div class="card-meta">
+                                        <span class="market-badge market-shopee">
+                                            <svg class="icon-xxs" aria-hidden="true">
+                                                <use href="#icon-bag" />
+                                            </svg>
+                                            Shopee
+                                        </span>
+                                        <span class="spec-chip chip-price">Rp1.000.000</span>
+                                        <span class="spec-chip">6/128GB</span>
+                                        <span class="spec-chip chip-accent">Tanya Admin</span>
+                                    </div>
+                                </div>
+
+                                <span class="open-indicator" aria-hidden="true">
+                                    <svg class="icon-sm arrow-icon">
+                                        <use href="#icon-arrow-up-right" />
+                                    </svg>
+                                </span>
+                            </a>
+                            <button type="button" class="copy-btn" data-copy-url="https://s.shopee.co.id/AUvzbpznFq"
+                                title="Salin tautan" aria-label="Salin tautan Poco M4 Pro 6/128GB Dapet Casan">
                                 <svg class="icon-copy" aria-hidden="true">
                                     <use href="#icon-copy" />
                                 </svg>
@@ -385,10 +713,10 @@
 
                         <!-- Produk 3 -->
                         <article class="link-item" data-category="hp" data-marketplace="shopee"
-                            data-search="tecno pova 6 12/256 ex garansi resmi hp smartphone gaming shopee">
-                            <a href="https://s.shopee.co.id/5LDgeQgR9M" target="_blank" rel="noopener noreferrer"
+                            data-search="xiaomi poco m7 pro 5g ram 8/256gb cek deskripsi minus 2120000 hp shopee">
+                            <a href="https://s.shopee.co.id/8VAuhYNVdE" target="_blank" rel="noopener noreferrer"
                                 class="link-card"
-                                aria-label="Buka produk Tecno Pova 6 12/256 Ex Garansi Resmi di Shopee">
+                                aria-label="Buka produk Xiaomi Poco M7 Pro 5G 8/256GB Cek Deskripsi Minus di Shopee">
                                 <span class="card-thumb thumb-phone" aria-hidden="true">
                                     <svg class="icon-link">
                                         <use href="#icon-phone" />
@@ -396,7 +724,7 @@
                                 </span>
 
                                 <div class="card-body">
-                                    <span class="card-title">Tecno Pova 6 12/256 Ex Garansi Resmi</span>
+                                    <span class="card-title">Xiaomi Poco M7 Pro 5G 8/256GB (Cek Deskripsi Minus)</span>
                                     <div class="card-meta">
                                         <span class="market-badge market-shopee">
                                             <svg class="icon-xxs" aria-hidden="true">
@@ -404,8 +732,10 @@
                                             </svg>
                                             Shopee
                                         </span>
-                                        <span class="spec-chip chip-accent">Ex Garansi Resmi</span>
-                                        <span class="spec-chip">12/256GB</span>
+                                        <span class="spec-chip chip-price">Rp2.120.000</span>
+                                        <span class="spec-chip chip-accent">5G</span>
+                                        <span class="spec-chip">8/256GB</span>
+                                        <span class="spec-chip chip-warn">Cek Minus</span>
                                     </div>
                                 </div>
 
@@ -415,8 +745,9 @@
                                     </svg>
                                 </span>
                             </a>
-                            <button type="button" class="copy-btn" data-copy-url="https://s.shopee.co.id/5LDgeQgR9M"
-                                title="Salin tautan" aria-label="Salin tautan Tecno Pova 6 12/256 Ex Garansi Resmi">
+                            <button type="button" class="copy-btn" data-copy-url="https://s.shopee.co.id/8VAuhYNVdE"
+                                title="Salin tautan"
+                                aria-label="Salin tautan Xiaomi Poco M7 Pro 5G 8/256GB Cek Deskripsi Minus">
                                 <svg class="icon-copy" aria-hidden="true">
                                     <use href="#icon-copy" />
                                 </svg>
@@ -424,20 +755,19 @@
                         </article>
 
                         <!-- Produk 4 -->
-                        <article class="link-item" data-category="laptop" data-marketplace="shopee"
-                            data-search="laptop second asus vivobook a442u intel core i5 8250u 8gb ram notebook shopee">
-                            <a href="https://s.shopee.co.id/4B1hsgpP0L" target="_blank" rel="noopener noreferrer"
+                        <article class="link-item" data-category="hp" data-marketplace="shopee"
+                            data-search="xiaomi redmi note 13 5g 8/256gb minus layak pakai 1790250 hp shopee">
+                            <a href="https://s.shopee.co.id/AAJ8QBATCC" target="_blank" rel="noopener noreferrer"
                                 class="link-card"
-                                aria-label="Buka produk Laptop Second Asus Vivobook A442U Intel Core i5 8250U 8GB RAM di Shopee">
-                                <span class="card-thumb thumb-laptop" aria-hidden="true">
+                                aria-label="Buka produk Xiaomi Redmi Note 13 5G 8/256GB Minus Layak Pakai di Shopee">
+                                <span class="card-thumb thumb-phone" aria-hidden="true">
                                     <svg class="icon-link">
-                                        <use href="#icon-laptop" />
+                                        <use href="#icon-phone" />
                                     </svg>
                                 </span>
 
                                 <div class="card-body">
-                                    <span class="card-title">Laptop Second Asus Vivobook A442U Intel Core i5 8250U 8GB
-                                        RAM</span>
+                                    <span class="card-title">Xiaomi Redmi Note 13 5G 8/256GB Minus Layak Pakai</span>
                                     <div class="card-meta">
                                         <span class="market-badge market-shopee">
                                             <svg class="icon-xxs" aria-hidden="true">
@@ -445,9 +775,10 @@
                                             </svg>
                                             Shopee
                                         </span>
-                                        <span class="spec-chip chip-violet">Core i5-8250U</span>
-                                        <span class="spec-chip">8GB RAM</span>
-                                        <span class="spec-chip">Laptop</span>
+                                        <span class="spec-chip chip-price">Rp1.790.250</span>
+                                        <span class="spec-chip chip-accent">5G</span>
+                                        <span class="spec-chip">8/256GB</span>
+                                        <span class="spec-chip chip-warn">Minus Layak Pakai</span>
                                     </div>
                                 </div>
 
@@ -457,9 +788,9 @@
                                     </svg>
                                 </span>
                             </a>
-                            <button type="button" class="copy-btn" data-copy-url="https://s.shopee.co.id/4B1hsgpP0L"
+                            <button type="button" class="copy-btn" data-copy-url="https://s.shopee.co.id/AAJ8QBATCC"
                                 title="Salin tautan"
-                                aria-label="Salin tautan Laptop Second Asus Vivobook A442U Intel Core i5 8250U 8GB RAM">
+                                aria-label="Salin tautan Xiaomi Redmi Note 13 5G 8/256GB Minus Layak Pakai">
                                 <svg class="icon-copy" aria-hidden="true">
                                     <use href="#icon-copy" />
                                 </svg>
@@ -468,18 +799,17 @@
 
                         <!-- Produk 5 -->
                         <article class="link-item" data-category="hp" data-marketplace="shopee"
-                            data-search="infinix gt 10 pro 8+256 matot di charger anget hp bahan minus shopee">
-                            <a href="https://s.shopee.co.id/6VPWP0rdez" target="_blank" rel="noopener noreferrer"
-                                class="link-card"
-                                aria-label="Buka produk Infinix GT 10 Pro 8+256 Matot di Charger Anget di Shopee">
-                                <span class="card-thumb thumb-repair" aria-hidden="true">
+                            data-search="tecno spark 10 pro 8/256gb 1250000 hp smartphone shopee">
+                            <a href="https://s.shopee.co.id/2BGqVk6Jg4" target="_blank" rel="noopener noreferrer"
+                                class="link-card" aria-label="Buka produk Tecno Spark 10 Pro 8/256GB di Shopee">
+                                <span class="card-thumb thumb-phone" aria-hidden="true">
                                     <svg class="icon-link">
-                                        <use href="#icon-wrench" />
+                                        <use href="#icon-phone" />
                                     </svg>
                                 </span>
 
                                 <div class="card-body">
-                                    <span class="card-title">Infinix GT 10 Pro 8+256 Matot di Charger Anget</span>
+                                    <span class="card-title">Tecno Spark 10 Pro 8/256GB</span>
                                     <div class="card-meta">
                                         <span class="market-badge market-shopee">
                                             <svg class="icon-xxs" aria-hidden="true">
@@ -487,7 +817,7 @@
                                             </svg>
                                             Shopee
                                         </span>
-                                        <span class="spec-chip chip-warn">Bahan / Matot</span>
+                                        <span class="spec-chip chip-price">Rp1.250.000</span>
                                         <span class="spec-chip">8/256GB</span>
                                     </div>
                                 </div>
@@ -498,9 +828,51 @@
                                     </svg>
                                 </span>
                             </a>
-                            <button type="button" class="copy-btn" data-copy-url="https://s.shopee.co.id/6VPWP0rdez"
+                            <button type="button" class="copy-btn" data-copy-url="https://s.shopee.co.id/2BGqVk6Jg4"
+                                title="Salin tautan" aria-label="Salin tautan Tecno Spark 10 Pro 8/256GB">
+                                <svg class="icon-copy" aria-hidden="true">
+                                    <use href="#icon-copy" />
+                                </svg>
+                            </button>
+                        </article>
+
+                        <!-- Produk 6 -->
+                        <article class="link-item" data-category="aksesoris" data-marketplace="shopee"
+                            data-search="jelly color 2 in 1 case layer jely silikon softcase hardcase casing hp aksesoris 12700 15700 shopee">
+                            <a href="https://s.shopee.co.id/9075oKYhRT" target="_blank" rel="noopener noreferrer"
+                                class="link-card"
+                                aria-label="Buka produk Jelly Color 2 in 1 Case Layer Silikon Softcase Hardcase Casing HP di Shopee">
+                                <span class="card-thumb thumb-laptop" aria-hidden="true">
+                                    <svg class="icon-link">
+                                        <use href="#icon-shield" />
+                                    </svg>
+                                </span>
+
+                                <div class="card-body">
+                                    <span class="card-title">Jelly Color 2 in 1 Case Layer Silikon Softcase / Hardcase
+                                        Casing HP</span>
+                                    <div class="card-meta">
+                                        <span class="market-badge market-shopee">
+                                            <svg class="icon-xxs" aria-hidden="true">
+                                                <use href="#icon-bag" />
+                                            </svg>
+                                            Shopee
+                                        </span>
+                                        <span class="spec-chip chip-price">Rp12.700 - Rp15.700</span>
+                                        <span class="spec-chip chip-violet">Casing HP</span>
+                                        <span class="spec-chip">2 in 1 Layer</span>
+                                    </div>
+                                </div>
+
+                                <span class="open-indicator" aria-hidden="true">
+                                    <svg class="icon-sm arrow-icon">
+                                        <use href="#icon-arrow-up-right" />
+                                    </svg>
+                                </span>
+                            </a>
+                            <button type="button" class="copy-btn" data-copy-url="https://s.shopee.co.id/9075oKYhRT"
                                 title="Salin tautan"
-                                aria-label="Salin tautan Infinix GT 10 Pro 8+256 Matot di Charger Anget">
+                                aria-label="Salin tautan Jelly Color 2 in 1 Case Layer Silikon Softcase Hardcase Casing HP">
                                 <svg class="icon-copy" aria-hidden="true">
                                     <use href="#icon-copy" />
                                 </svg>
@@ -517,8 +889,8 @@
                         </svg>
                     </div>
                     <p class="empty-title">Tautan tidak ditemukan</p>
-                    <p class="empty-desc" id="emptyStateDesc">Coba kata kunci lain seperti HP, Laptop, Infinix, OPPO,
-                        Tecno, atau Asus.</p>
+                    <p class="empty-desc" id="emptyStateDesc">Coba kata kunci lain seperti HP, Laptop, Hably, Nextin,
+                        Misterbb, Shopee, atau Tokopedia.</p>
                     <button type="button" class="glass-btn empty-reset-btn" id="resetFilterBtn">
                         Reset Pencarian
                     </button>
@@ -538,7 +910,7 @@
         <span class="toast-text" id="glassToastText"></span>
     </div>
 
-    <script src="js/script.js?v=2"></script>
+    <script src="js/script.js?v=3"></script>
 </body>
 
 </html>
